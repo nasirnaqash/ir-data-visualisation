@@ -1,0 +1,32 @@
+Synthetic IR Dataset Summary
+========================================
+
+Frame size: 256x256
+Number of frames: 30
+Number of objects: 5
+
+Objects in scene:
+  1. BlobShape
+     - Initial temperature: 30.1°C
+     - Size: (36, 52)
+  2. EquipmentShape
+     - Initial temperature: 22.6°C
+     - Size: (53, 45)
+  3. VehicleShape
+     - Initial temperature: 58.6°C
+     - Size: (77, 43)
+  4. EquipmentShape
+     - Initial temperature: 23.0°C
+     - Size: (47, 40)
+  5. VehicleShape
+     - Initial temperature: 23.0°C
+     - Size: (63, 44)
+
+Sensor characteristics:
+  - NETD: 0.05
+  - Bit depth: 12
+  - Focal blur: 1.0
+
+Temperature ranges:
+  - Background: 20-25°C
+  - Objects: 30-40°C

@@ -1,0 +1,42 @@
+# IR Dataset Generator Configuration
+# Adjust these parameters to customize the synthetic IR dataset
+
+frame:
+  width: 256          # Frame width in pixels
+  height: 256         # Frame height in pixels
+  num_frames: 30      # Total number of frames to generate
+
+temperature:
+  background_min: 20  # Minimum background temperature (°C)
+  background_max: 25  # Maximum background temperature (°C)
+  object_min: 30      # Minimum object temperature (°C)
+  object_max: 40      # Maximum object temperature (°C)
+  min_display: 15     # Minimum temperature for grayscale mapping (°C)
+  max_display: 45     # Maximum temperature for grayscale mapping (°C)
+
+objects:
+  num_objects: 5      # Number of thermal objects in the scene
+  types:              # Available object types
+    - "human"         # Human silhouette with realistic heat distribution
+    - "equipment"     # Equipment/machinery with hot spots
+    - "blob"          # Abstract organic blob shape
+    - "vehicle"       # Vehicle with engine heat signature
+
+sensor:
+  netd: 0.05          # Noise Equivalent Temperature Difference
+  bit_depth: 12       # ADC bit depth (typical: 12-14 bits)
+  focal_blur: 1.0     # Optical blur strength
+  noise_level: 0.02   # Thermal noise level
+  bad_pixel_rate: 0.001  # Rate of dead/hot pixels
+
+motion:
+  types:              # Motion patterns for objects
+    - "linear"        # Straight line motion with bouncing
+    - "circular"      # Circular orbit
+    - "sinusoidal"    # Wave-like motion
+    - "random_walk"   # Brownian motion
+  max_velocity: 3.0   # Maximum velocity in pixels/frame
+
+output:
+  directory: "output/frames"  # Output directory for frames
+  format: "png"               # Output image format

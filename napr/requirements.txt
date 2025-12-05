@@ -1,0 +1,15 @@
+# Core libraries for IR dataset generation
+numpy>=1.26.0
+opencv-python>=4.8.1.78
+Pillow>=10.0.0
+matplotlib>=3.8.0
+scipy>=1.11.1
+
+# Additional useful libraries
+scikit-image>=0.22.0
+PyYAML>=6.0.1
+tqdm>=4.66.1
+jupyter>=1.0.0
+notebook>=7.0.6
+ipykernel>=6.25.2
+ipython==9.7.0
